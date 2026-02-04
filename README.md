@@ -31,6 +31,10 @@ The app allows users to search for any city and instantly view current weather c
 
 ![Weather App Preview](./src/assets/weather.png)
 
+## Live on vercel
+
+live:https://weather-app-flame-sigma-60.vercel.app/ 
+
 👩‍💻 Author
 
 Sakshi Kirola
